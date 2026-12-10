@@ -8,23 +8,23 @@
 }*/
 
 function min(a,b){
-    return (a>b) ? a : b;
+    return (a<b) ? a : b;
 }
-min(2,5)
-min(3, -1)
-min(1,1)
+console.log(min(2,5))
+console.log(min(3, -1))
+console.log(min(1,1))
 
 
 function pow(x,n){
     let result = x;
-    for(i = 1; i<= n; i++){
+    for(let i = 1; i<= n; i++){
     result *= x ;
 return (result);
     } 
 }
-pow(3, 2) 
-pow(3, 3) 
-pow(1, 100) 
+console.log(pow(3, 2))
+console.log(pow(3, 3)) 
+console.log(pow(1, 100)) 
 
 // function checkage(age){
 //     return (age > 18) ? true : console.log('Did parents allow you?');
@@ -76,7 +76,7 @@ console.log(palindrome("racecar"));
 
 
 function captilise(cap){
-  let first = cap.chartAt(0).toUpperCase();
+  let first = cap.charAt(0).toUpperCase();
   let rest = cap.slice(1).toLowerCase();
     return first + rest;
 }
